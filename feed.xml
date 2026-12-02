@@ -5,8 +5,24 @@
   <link>https://aistudiohana.ir/blog.html</link>
   <description>مجله‌ی آموزش هوش مصنوعی و تولید محتوا، نوشته‌ی هانا موسوی.</description>
   <language>fa-IR</language>
-  <lastBuildDate>Wed, 25 Nov 2026 10:27:16 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 08:25:59 +0000</lastBuildDate>
   <atom:link href="https://aistudiohana.ir/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>اخبار هوش مصنوعی هفته: تدوین با CapCut داخل ChatGPT، ویدیوساز Google Photos و هوش مصنوعی در لایو یوتیوب</title>
+    <link>https://aistudiohana.ir/articles/ai-news-week-2026-12-02.html</link>
+    <guid isPermaLink="true">https://aistudiohana.ir/articles/ai-news-week-2026-12-02.html</guid>
+    <description>مهم‌ترین خبرهای هوش مصنوعی ۲۵ نوامبر تا ۲ دسامبر برای تولیدکننده‌های محتوا: افزونه‌ی CapCut در ChatGPT، ویدیوساز خودکار Google Photos، Ask YouTube در لایو، سهمیه‌ی مشترک ChatGPT و Codex و کنترل تازه‌ی حریم خصوصی گوگل.</description>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0330</pubDate>
+    <category>اخبار</category>
+  </item>
+  <item>
+    <title>تقویم محتوایی با هوش مصنوعی: برنامه‌ی یک ماه پیجت در یک عصر</title>
+    <link>https://aistudiohana.ir/articles/content-calendar-with-ai.html</link>
+    <guid isPermaLink="true">https://aistudiohana.ir/articles/content-calendar-with-ai.html</guid>
+    <description>راهنمای قدم‌به‌قدم ساخت تقویم محتوایی با کمک هوش مصنوعی؛ از تعیین ستون‌های محتوایی و گرفتن ایده تا چیدن جدول ماهانه و اشتباه‌هایی که باید از آنها دوری کنی.</description>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0330</pubDate>
+    <category>برنامه‌ریزی</category>
+  </item>
   <item>
     <title>اخبار هوش مصنوعی هفته: دستیار متا در دایرکت اینستاگرام، ویرایش دقیق Ideogram و GIF در Gemini</title>
     <link>https://aistudiohana.ir/articles/ai-news-week-2026-11-25.html</link>
