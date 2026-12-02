@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T08:54:33+00:00",
+  "generated": "2026-12-02T09:08:27+00:00",
   "site": {
     "name": "hana.aistudio",
     "url": "https://aistudiohana.ir",
@@ -433,8 +433,16 @@
         "num": "I",
         "icon": "spark",
         "href": "https://aistudiohana.ir/student-works.html?ch=animation",
-        "count": 9,
+        "count": 10,
         "items": [
+          {
+            "kind": "video",
+            "title": "نسخه‌ای از تو",
+            "student": "",
+            "file": "assets/media/students/animation/10-a-copy-of-you.mp4",
+            "poster": "assets/media/students/animation/10-a-copy-of-you.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "در آغوش نور مادر",
@@ -822,8 +830,24 @@
         "num": "XI",
         "icon": "brief",
         "href": "https://aistudiohana.ir/student-works.html?ch=real-estate",
-        "count": 4,
+        "count": 6,
         "items": [
+          {
+            "kind": "video",
+            "title": "از فضای خام تا شوروم خودرو",
+            "student": "",
+            "file": "assets/media/students/real-estate/05-car-showroom.mp4",
+            "poster": "assets/media/students/real-estate/05-car-showroom.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "از آشپزخانه خالی تا بازسازی کامل",
+            "student": "",
+            "file": "assets/media/students/real-estate/06-kitchen-renovation.mp4",
+            "poster": "assets/media/students/real-estate/06-kitchen-renovation.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "از سالن خالی تا نشیمن لوکس",
