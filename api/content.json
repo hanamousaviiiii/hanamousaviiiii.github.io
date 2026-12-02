@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-25T10:27:16+00:00",
+  "generated": "2026-12-02T06:30:17+00:00",
   "site": {
     "name": "hana.aistudio",
     "url": "https://aistudiohana.ir",
@@ -405,8 +405,16 @@
         "num": "I",
         "icon": "spark",
         "href": "https://aistudiohana.ir/student-works.html?ch=animation",
-        "count": 6,
+        "count": 7,
         "items": [
+          {
+            "kind": "video",
+            "title": "مادر دورت بگردم",
+            "student": "",
+            "file": "assets/media/students/animation/07-mother-life-path.mp4",
+            "poster": "assets/media/students/animation/07-mother-life-path.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "اگه هنوز کنارت هست، بغلش کن",
@@ -627,8 +635,17 @@
         "num": "VI",
         "icon": "phone",
         "href": "https://aistudiohana.ir/student-works.html?ch=story-motion",
-        "count": 0,
-        "items": []
+        "count": 1,
+        "items": [
+          {
+            "kind": "video",
+            "title": "کاهش سایز؛ کلینیک زیبایی",
+            "student": "",
+            "file": "assets/media/students/story-motion/01-size-reduction-story.mp4",
+            "poster": "assets/media/students/story-motion/01-size-reduction-story.jpg",
+            "shape": ""
+          }
+        ]
       },
       {
         "slug": "series",
@@ -710,8 +727,16 @@
         "num": "X",
         "icon": "music",
         "href": "https://aistudiohana.ir/student-works.html?ch=music-video",
-        "count": 1,
+        "count": 2,
         "items": [
+          {
+            "kind": "video",
+            "title": "الان تو آسمونی",
+            "student": "",
+            "file": "assets/media/students/music-video/02-candle-window.mp4",
+            "poster": "assets/media/students/music-video/02-candle-window.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "عشق در غروب ساحل",
@@ -729,8 +754,16 @@
         "num": "XI",
         "icon": "brief",
         "href": "https://aistudiohana.ir/student-works.html?ch=real-estate",
-        "count": 3,
+        "count": 4,
         "items": [
+          {
+            "kind": "video",
+            "title": "از سالن خالی تا نشیمن لوکس",
+            "student": "",
+            "file": "assets/media/students/real-estate/04-luxury-living-room.mp4",
+            "poster": "assets/media/students/real-estate/04-luxury-living-room.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "از فضای خام تا نشیمن ایرانی",
