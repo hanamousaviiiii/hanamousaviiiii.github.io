@@ -1,4 +1,18 @@
 {
-  "01-bazaar-presenter.mp4": {"title": "تبلیغ بازار پوشاک با مجری AI", "student": ""},
-  "02-scarf-product.mp4": {"title": "از عکس موبایل تا ویدیوی محصول", "student": ""}
+  "01-bazaar-presenter.mp4": {
+    "title": "تبلیغ بازار پوشاک با مجری AI",
+    "student": ""
+  },
+  "02-scarf-product.mp4": {
+    "title": "از عکس موبایل تا ویدیوی محصول",
+    "student": ""
+  },
+  "03-kidswear-measurements.mp4": {
+    "title": "راهنمای اندازه‌گیری پوشاک کودک",
+    "student": ""
+  },
+  "04-sara-sport-bar.mp4": {
+    "title": "غذای بعد تمرین؛ سارا اسپرت بار",
+    "student": ""
+  }
 }

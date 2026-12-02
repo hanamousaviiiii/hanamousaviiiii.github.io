@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T08:25:59+00:00",
+  "generated": "2026-12-02T08:54:33+00:00",
   "site": {
     "name": "hana.aistudio",
     "url": "https://aistudiohana.ir",
@@ -433,8 +433,24 @@
         "num": "I",
         "icon": "spark",
         "href": "https://aistudiohana.ir/student-works.html?ch=animation",
-        "count": 7,
+        "count": 9,
         "items": [
+          {
+            "kind": "video",
+            "title": "در آغوش نور مادر",
+            "student": "",
+            "file": "assets/media/students/animation/08-mother-light-embrace.mp4",
+            "poster": "assets/media/students/animation/08-mother-light-embrace.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "تراپی؟ نه ممنون، قهوه",
+            "student": "",
+            "file": "assets/media/students/animation/09-coffee-not-therapy.mp4",
+            "poster": "assets/media/students/animation/09-coffee-not-therapy.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "مادر دورت بگردم",
@@ -510,8 +526,16 @@
         "num": "III",
         "icon": "layers",
         "href": "https://aistudiohana.ir/student-works.html?ch=motion-graphics",
-        "count": 9,
+        "count": 10,
         "items": [
+          {
+            "kind": "video",
+            "title": "دوباره همدیگه رو می‌بینیم؟",
+            "student": "",
+            "file": "assets/media/students/motion-graphics/10-euler-will-we-meet.mp4",
+            "poster": "assets/media/students/motion-graphics/10-euler-will-we-meet.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "نقشه‌ی سرزمین هوش مصنوعی",
@@ -701,8 +725,24 @@
         "num": "VIII",
         "icon": "bag",
         "href": "https://aistudiohana.ir/student-works.html?ch=product-ads",
-        "count": 2,
+        "count": 4,
         "items": [
+          {
+            "kind": "video",
+            "title": "راهنمای اندازه‌گیری پوشاک کودک",
+            "student": "",
+            "file": "assets/media/students/product-ads/03-kidswear-measurements.mp4",
+            "poster": "assets/media/students/product-ads/03-kidswear-measurements.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "غذای بعد تمرین؛ سارا اسپرت بار",
+            "student": "",
+            "file": "assets/media/students/product-ads/04-sara-sport-bar.mp4",
+            "poster": "assets/media/students/product-ads/04-sara-sport-bar.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "تبلیغ بازار پوشاک با مجری AI",
