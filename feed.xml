@@ -5,8 +5,16 @@
   <link>https://aistudiohana.ir/blog.html</link>
   <description>مجله‌ی آموزش هوش مصنوعی و تولید محتوا، نوشته‌ی هانا موسوی.</description>
   <language>fa-IR</language>
-  <lastBuildDate>Wed, 02 Dec 2026 08:25:59 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 08:14:55 +0000</lastBuildDate>
   <atom:link href="https://aistudiohana.ir/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>کپشن‌نویسی با هوش مصنوعی: متنی که مخاطب را به اقدام برساند</title>
+    <link>https://aistudiohana.ir/articles/ai-captions-that-sell.html</link>
+    <guid isPermaLink="true">https://aistudiohana.ir/articles/ai-captions-that-sell.html</guid>
+    <description>آموزش عملی نوشتن کپشن اینستاگرام با کمک هوش مصنوعی؛ از ساختار کپشن مؤثر و درخواست درست تا ترکیب نسخه‌ها، لحن شخصی و اشتباه‌های رایج.</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0330</pubDate>
+    <category>نویسندگی</category>
+  </item>
   <item>
     <title>اخبار هوش مصنوعی هفته: تدوین با CapCut داخل ChatGPT، ویدیوساز Google Photos و هوش مصنوعی در لایو یوتیوب</title>
     <link>https://aistudiohana.ir/articles/ai-news-week-2026-12-02.html</link>
