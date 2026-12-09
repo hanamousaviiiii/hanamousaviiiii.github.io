@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T08:14:55+00:00",
+  "generated": "2026-12-09T06:48:08+00:00",
   "site": {
     "name": "hana.aistudio",
     "url": "https://aistudiohana.ir",
@@ -447,8 +447,16 @@
         "num": "I",
         "icon": "spark",
         "href": "https://aistudiohana.ir/student-works.html?ch=animation",
-        "count": 10,
+        "count": 11,
         "items": [
+          {
+            "kind": "video",
+            "title": "تیزر بلک فرایدی موشن ادیت",
+            "student": "",
+            "file": "assets/media/students/animation/11-black-friday-moon-edit.mp4",
+            "poster": "assets/media/students/animation/11-black-friday-moon-edit.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "نسخه‌ای از تو",
@@ -548,8 +556,16 @@
         "num": "III",
         "icon": "layers",
         "href": "https://aistudiohana.ir/student-works.html?ch=motion-graphics",
-        "count": 10,
+        "count": 11,
         "items": [
+          {
+            "kind": "video",
+            "title": "۳ اشتباه در پرامپت‌نویسی",
+            "student": "",
+            "file": "assets/media/students/motion-graphics/11-three-prompt-mistakes.mp4",
+            "poster": "assets/media/students/motion-graphics/11-three-prompt-mistakes.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "دوباره همدیگه رو می‌بینیم؟",
@@ -639,8 +655,16 @@
         "num": "IV",
         "icon": "smile",
         "href": "https://aistudiohana.ir/student-works.html?ch=beauty-dental",
-        "count": 2,
+        "count": 3,
         "items": [
+          {
+            "kind": "video",
+            "title": "دندونات دارن بهت هشدار میدن",
+            "student": "",
+            "file": "assets/media/students/beauty-dental/03-teeth-warning-signs.mp4",
+            "poster": "assets/media/students/beauty-dental/03-teeth-warning-signs.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "طراحی فرم بینی",
@@ -747,8 +771,24 @@
         "num": "VIII",
         "icon": "bag",
         "href": "https://aistudiohana.ir/student-works.html?ch=product-ads",
-        "count": 4,
+        "count": 6,
         "items": [
+          {
+            "kind": "video",
+            "title": "معرفی تجهیزات وارداتی بازرگانی",
+            "student": "",
+            "file": "assets/media/students/product-ads/05-imported-bath-fixtures.mp4",
+            "poster": "assets/media/students/product-ads/05-imported-bath-fixtures.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "معرفی ضد آفتاب هلیوکر",
+            "student": "",
+            "file": "assets/media/students/product-ads/06-heliocare-360-water.mp4",
+            "poster": "assets/media/students/product-ads/06-heliocare-360-water.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "راهنمای اندازه‌گیری پوشاک کودک",
@@ -790,8 +830,16 @@
         "num": "IX",
         "icon": "edit",
         "href": "https://aistudiohana.ir/student-works.html?ch=ai-editing",
-        "count": 2,
+        "count": 3,
         "items": [
+          {
+            "kind": "video",
+            "title": "بدون کلاد، فقط با گوشی",
+            "student": "",
+            "file": "assets/media/students/ai-editing/03-no-cloud-phone-only.mp4",
+            "poster": "assets/media/students/ai-editing/03-no-cloud-phone-only.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "فیلر بادی؛ واکنش بدن و بهترین نتیجه",
