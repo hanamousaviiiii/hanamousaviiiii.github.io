@@ -5,8 +5,16 @@
   <link>https://aistudiohana.ir/blog.html</link>
   <description>مجله‌ی آموزش هوش مصنوعی و تولید محتوا، نوشته‌ی هانا موسوی.</description>
   <language>fa-IR</language>
-  <lastBuildDate>Wed, 09 Dec 2026 06:52:14 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 08:15:30 +0000</lastBuildDate>
   <atom:link href="https://aistudiohana.ir/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>اخبار هوش مصنوعی هفته: دستیار Cora در Canva، کمیک‌ساز Gemini Notebook و ویدیوی ۴۵ ثانیه‌ای HappyWan</title>
+    <link>https://aistudiohana.ir/articles/ai-news-week-2026-12-09.html</link>
+    <guid isPermaLink="true">https://aistudiohana.ir/articles/ai-news-week-2026-12-09.html</guid>
+    <description>مهم‌ترین خبرهای هوش مصنوعی ۲ تا ۹ دسامبر برای تولیدکننده‌های محتوا: Nano Banana 3، کمیک‌سازی در Gemini Notebook، دستیار طراحی Cora در Canva، مدل ویدیویی HappyWan و ترجمه‌ی زنده‌ی Gemini.</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0330</pubDate>
+    <category>اخبار</category>
+  </item>
   <item>
     <title>نانو بنانا ۳: مدل تازه‌ی گوگل که ویرایش تصویر را دقیق می‌کند</title>
     <link>https://aistudiohana.ir/articles/nano-banana-3.html</link>
