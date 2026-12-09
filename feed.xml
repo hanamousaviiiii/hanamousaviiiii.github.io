@@ -5,8 +5,16 @@
   <link>https://aistudiohana.ir/blog.html</link>
   <description>مجله‌ی آموزش هوش مصنوعی و تولید محتوا، نوشته‌ی هانا موسوی.</description>
   <language>fa-IR</language>
-  <lastBuildDate>Sun, 06 Dec 2026 08:14:55 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 06:52:14 +0000</lastBuildDate>
   <atom:link href="https://aistudiohana.ir/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>نانو بنانا ۳: مدل تازه‌ی گوگل که ویرایش تصویر را دقیق می‌کند</title>
+    <link>https://aistudiohana.ir/articles/nano-banana-3.html</link>
+    <guid isPermaLink="true">https://aistudiohana.ir/articles/nano-banana-3.html</guid>
+    <description>معرفی Nano Banana 3 گوگل: انتخاب و ویرایش یک شیء، لایه‌بندی تصویر، پس‌زمینه‌ی شفاف، کنترل رنگ و فونت، SVG قابل ویرایش، و اینکه برای ساخت محتوا با گوشی چه معنایی دارد.</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0330</pubDate>
+    <category>تصویر</category>
+  </item>
   <item>
     <title>کپشن‌نویسی با هوش مصنوعی: متنی که مخاطب را به اقدام برساند</title>
     <link>https://aistudiohana.ir/articles/ai-captions-that-sell.html</link>
