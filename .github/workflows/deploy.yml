@@ -1,4 +1,6 @@
-# Builds the site from content/ + _build/ and publishes it to GitHub Pages.
+# Builds the site from content/ + _build/ and publishes it to GitHub Pages (backup) and to
+# ArvanCloud Object Storage (aistudiohana.ir). The Arvan job runs only when the repo variable
+# ARVAN_DEPLOY_ENABLED is 'true' and uses the ARVAN_* Actions secrets. It never deletes bucket objects.
 # Runs on every push to main (including every "Publish" in the admin panel at /admin/).
 # One-time setting: Repo Settings -> Pages -> Build and deployment -> Source = "GitHub Actions".
 name: Build and deploy site
@@ -49,7 +51,16 @@ jobs:
         with:
           path: _site
 
-  deploy:
+      # Second, plain artifact (not a tarball) used by the deploy-arvan job.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site-arvan
+          path: _site
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
+
+  deploy-pages:
     needs: build
     runs-on: ubuntu-latest
     environment:
@@ -58,3 +69,38 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  deploy-arvan:
+    needs: build
+    runs-on: ubuntu-latest
+    if: ${{ vars.ARVAN_DEPLOY_ENABLED == 'true' }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: site-arvan
+          path: _site
+
+      - name: Check built site
+        run: test -f _site/index.html
+
+      - name: Sync site to Arvan Object Storage
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.ARVAN_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.ARVAN_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: ir-thr-at1
+          AWS_EC2_METADATA_DISABLED: 'true'
+          ARVAN_BUCKET: ${{ secrets.ARVAN_BUCKET }}
+        run: |
+          set -euo pipefail
+          if [ -z "${ARVAN_BUCKET}" ] || [ -z "${AWS_ACCESS_KEY_ID}" ] || [ -z "${AWS_SECRET_ACCESS_KEY}" ]; then
+            echo "Missing ARVAN_* secrets. Refusing to run."
+            exit 1
+          fi
+          # Static website error document: reuse 404.html when the build has no error.html.
+          if [ ! -f _site/error.html ] && [ -f _site/404.html ]; then cp _site/404.html _site/error.html; fi
+          aws configure set default.s3.addressing_style path
+          # No --delete on purpose: existing objects in the bucket are never removed.
+          aws s3 sync _site "s3://${ARVAN_BUCKET}" \
+            --endpoint-url https://s3.ir-central1.arvanstorage.ir \
+            --acl public-read \
+            --no-progress
