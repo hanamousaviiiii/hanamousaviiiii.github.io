@@ -5,8 +5,16 @@
   <link>https://aistudiohana.ir/blog.html</link>
   <description>مجله‌ی آموزش هوش مصنوعی و تولید محتوا، نوشته‌ی هانا موسوی.</description>
   <language>fa-IR</language>
-  <lastBuildDate>Wed, 09 Dec 2026 08:15:30 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 08:23:02 +0000</lastBuildDate>
   <atom:link href="https://aistudiohana.ir/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>صداگذاری ویدیو با هوش مصنوعی: صدایی طبیعی برای ریلز و معرفی محصول</title>
+    <link>https://aistudiohana.ir/articles/ai-voiceover-for-reels.html</link>
+    <guid isPermaLink="true">https://aistudiohana.ir/articles/ai-voiceover-for-reels.html</guid>
+    <description>راهنمای کاربردی صداگذاری ریلز با هوش مصنوعی؛ از نوشتن متن مخصوص گفتار و انتخاب صدای هماهنگ با برند تا طبیعی‌تر کردن خروجی و نکته‌های اخلاقی شبیه‌سازی صدا.</description>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0330</pubDate>
+    <category>صدا</category>
+  </item>
   <item>
     <title>اخبار هوش مصنوعی هفته: دستیار Cora در Canva، کمیک‌ساز Gemini Notebook و ویدیوی ۴۵ ثانیه‌ای HappyWan</title>
     <link>https://aistudiohana.ir/articles/ai-news-week-2026-12-09.html</link>
