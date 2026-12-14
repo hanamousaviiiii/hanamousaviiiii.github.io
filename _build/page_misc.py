@@ -9,7 +9,9 @@ ARTS = [(a['url'], a.get('title', ''), a.get('description', ''), a.get('minutes'
 
 def _cover(i, pre=''):
     a = _ARTICLES[i]; img = content.media_path(a.get('image'), pre)
-    if img: return f'<div class="art" style="background:url(\'{img}\') center/cover no-repeat"></div>'
+    if img:
+        alt = (a.get('image_alt') or '').replace('"', '&quot;')
+        return f'<div class="art"><img src="{img}" alt="{alt}" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover"></div>'
     return f'<div class="art {a.get("cover") or "a1"}"></div>'
 
 def article_body(slug, pre=''):
@@ -39,7 +41,8 @@ def blog():
 def article(i):
     slug,t,d,m,tag,art = ARTS[i]
     others = ''.join(f'<a class="link-row glass" href="{s}.html"><span class="lr-ic">{icon("book")}</span><span class="lr-tx"><b>{tt}</b><small>{mm} دقیقه مطالعه</small></span>{icon("arrow","arrow")}</a>' for s,tt,_,mm,_,_ in ARTS if s!=slug)
-    html = head(f'{t} | هانا موسوی', d, '../')
+    _img = content.media_path(_ARTICLES[i].get('image'), 'https://aistudiohana.ir/')
+    html = head(f'{t} | هانا موسوی', d, '../', extra=(f'<meta property="og:image" content="{_img}">' if _img else ''))
     html += nav('../', 'blog.html')
     html += f'''<main><article class="reading">
  <header class="art-head"><div class="wrap narrow">

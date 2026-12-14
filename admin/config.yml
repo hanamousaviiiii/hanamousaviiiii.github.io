@@ -335,7 +335,8 @@ collections:
       - { label: "تاریخ انتشار (اختیاری)", name: date, widget: datetime, required: false, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
       - { label: "ترتیب نمایش (عدد کمتر = بالاتر، اولی ویژه است)", name: order, widget: number, value_type: int, default: 10 }
       - { label: "منتشر شود", name: published, widget: boolean, default: true }
-      - { label: "عکس کاور (اختیاری)", name: image, widget: image, required: false, choose_url: false }
+      - { label: "عکس کاور (اختیاری)", name: image, widget: image, required: false, choose_url: false, hint: "بنر مقاله، پیشنهاد: افقی ۱۶:۹ مثل ۱۲۸۰×۷۲۰. اگر خالی بماند طرح رنگی نمایش داده می‌شود." }
+      - { label: "توضیح عکس کاور (برای دسترسی و گوگل)", name: image_alt, widget: string, required: false }
       - label: "طرح رنگی کاور (اگر عکس ندارید)"
         name: cover
         widget: select
