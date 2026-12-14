@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T07:46:14+00:00",
+  "generated": "2026-12-14T07:48:31+00:00",
   "site": {
     "name": "hana.aistudio",
     "url": "https://aistudiohana.ir",
@@ -598,8 +598,16 @@
         "num": "III",
         "icon": "layers",
         "href": "https://aistudiohana.ir/student-works.html?ch=motion-graphics",
-        "count": 11,
+        "count": 12,
         "items": [
+          {
+            "kind": "video",
+            "title": "ویدیو بوتاکس با موشن گرافیک",
+            "student": "",
+            "file": "assets/media/students/motion-graphics/12-botox-motion-graphics.mp4",
+            "poster": "assets/media/students/motion-graphics/12-botox-motion-graphics.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "۳ اشتباه در پرامپت‌نویسی",
@@ -697,8 +705,24 @@
         "num": "IV",
         "icon": "smile",
         "href": "https://aistudiohana.ir/student-works.html?ch=beauty-dental",
-        "count": 3,
+        "count": 5,
         "items": [
+          {
+            "kind": "video",
+            "title": "عوارض شکستن آجیل با دندان",
+            "student": "",
+            "file": "assets/media/students/beauty-dental/04-cracking-nuts-with-teeth.mp4",
+            "poster": "assets/media/students/beauty-dental/04-cracking-nuts-with-teeth.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "آسیب جوش شیرین برای سفیدی دندان",
+            "student": "",
+            "file": "assets/media/students/beauty-dental/05-baking-soda-teeth-whitening.mp4",
+            "poster": "assets/media/students/beauty-dental/05-baking-soda-teeth-whitening.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "دندونات دارن بهت هشدار میدن",
@@ -775,8 +799,16 @@
         "num": "VI",
         "icon": "phone",
         "href": "https://aistudiohana.ir/student-works.html?ch=story-motion",
-        "count": 1,
+        "count": 2,
         "items": [
+          {
+            "kind": "video",
+            "title": "انیمیشن شنی برای پدر",
+            "student": "",
+            "file": "assets/media/students/story-motion/02-sand-animation-father.mp4",
+            "poster": "assets/media/students/story-motion/02-sand-animation-father.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "کاهش سایز؛ کلینیک زیبایی",
@@ -907,8 +939,16 @@
         "num": "X",
         "icon": "music",
         "href": "https://aistudiohana.ir/student-works.html?ch=music-video",
-        "count": 2,
+        "count": 3,
         "items": [
+          {
+            "kind": "video",
+            "title": "اجرای زنده‌ی گروه ربات‌ها",
+            "student": "",
+            "file": "assets/media/students/music-video/03-robot-band-live.mp4",
+            "poster": "assets/media/students/music-video/03-robot-band-live.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "الان تو آسمونی",
