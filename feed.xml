@@ -5,8 +5,16 @@
   <link>https://aistudiohana.ir/blog.html</link>
   <description>مجله‌ی آموزش هوش مصنوعی و تولید محتوا، نوشته‌ی هانا موسوی.</description>
   <language>fa-IR</language>
-  <lastBuildDate>Mon, 14 Dec 2026 07:55:26 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 08:20:30 +0000</lastBuildDate>
   <atom:link href="https://aistudiohana.ir/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>اخبار هوش مصنوعی هفته: ویدیوی یک‌دقیقه‌ای PixVerse V7، دوبله‌ی آوازی ElevenLabs و دستیار Gemini</title>
+    <link>https://aistudiohana.ir/articles/ai-news-week-2026-12-16.html</link>
+    <guid isPermaLink="true">https://aistudiohana.ir/articles/ai-news-week-2026-12-16.html</guid>
+    <description>مهم‌ترین خبرهای هوش مصنوعی ۱۴ تا ۱۶ دسامبر برای تولیدکننده‌های محتوا: PixVerse V7 با ویدیوی ۶۰ ثانیه‌ای، Seedance 2.6، دوبله‌ی آوازی Eleven Dubbing v2.5، تب Agent در Gemini و Skydive در ChatGPT.</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0330</pubDate>
+    <category>اخبار</category>
+  </item>
   <item>
     <title>تحلیل ویدیو با Gemini: ریلزت را به هوش مصنوعی نشان بده</title>
     <link>https://aistudiohana.ir/articles/gemini-video-analysis.html</link>
