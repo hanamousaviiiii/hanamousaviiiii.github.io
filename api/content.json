@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T08:21:19+00:00",
+  "generated": "2026-12-20T20:43:55+00:00",
   "site": {
     "name": "hana.aistudio",
     "url": "https://aistudiohana.ir",
@@ -545,8 +545,48 @@
         "num": "I",
         "icon": "spark",
         "href": "https://aistudiohana.ir/student-works.html?ch=animation",
-        "count": 11,
+        "count": 16,
         "items": [
+          {
+            "kind": "video",
+            "title": "مرد خمیری روی پله‌های کوچه",
+            "student": "",
+            "file": "assets/media/students/animation/12-clay-character-on-steps.mp4",
+            "poster": "assets/media/students/animation/12-clay-character-on-steps.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "هیولای همبرگری و سرآشپز",
+            "student": "",
+            "file": "assets/media/students/animation/13-burger-monster-and-chef.mp4",
+            "poster": "assets/media/students/animation/13-burger-monster-and-chef.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "می‌گفتن تو هیچی نمی‌شی",
+            "student": "",
+            "file": "assets/media/students/animation/14-model-blogger-versions.mp4",
+            "poster": "assets/media/students/animation/14-model-blogger-versions.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "فقط یه گاز؛ وسوسه‌های رژیم",
+            "student": "",
+            "file": "assets/media/students/animation/15-just-one-bite-diet.mp4",
+            "poster": "assets/media/students/animation/15-just-one-bite-diet.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "سلام عزیزم؛ شخصیت‌های کارتونی",
+            "student": "",
+            "file": "assets/media/students/animation/16-cartoon-hello-dear.mp4",
+            "poster": "assets/media/students/animation/16-cartoon-hello-dear.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "تیزر بلک فرایدی موشن ادیت",
@@ -644,8 +684,49 @@
         "num": "II",
         "icon": "camera",
         "href": "https://aistudiohana.ir/student-works.html?ch=camera-shots",
-        "count": 0,
-        "items": []
+        "count": 5,
+        "items": [
+          {
+            "kind": "video",
+            "title": "حرکت دست به سمت لنز در راهروی نئونی",
+            "student": "",
+            "file": "assets/media/students/camera-shots/01-reaching-toward-lens.mp4",
+            "poster": "assets/media/students/camera-shots/01-reaching-toward-lens.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "نمای پایین تا کلوزآپ شخصیت موزی",
+            "student": "",
+            "file": "assets/media/students/camera-shots/02-low-angle-banana-character.mp4",
+            "poster": "assets/media/students/camera-shots/02-low-angle-banana-character.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "نمای چشم‌ماهی در کوچه‌ی رنگی",
+            "student": "",
+            "file": "assets/media/students/camera-shots/03-fisheye-street-style.mp4",
+            "poster": "assets/media/students/camera-shots/03-fisheye-street-style.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "از نمای باز کوچه تا کلوزآپ عینک آفتابی",
+            "student": "",
+            "file": "assets/media/students/camera-shots/04-wide-to-closeup-sunglasses.mp4",
+            "poster": "assets/media/students/camera-shots/04-wide-to-closeup-sunglasses.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "تمرین در آشپزخانه با نماهای متنوع",
+            "student": "",
+            "file": "assets/media/students/camera-shots/05-kitchen-workout-angles.mp4",
+            "poster": "assets/media/students/camera-shots/05-kitchen-workout-angles.jpg",
+            "shape": ""
+          }
+        ]
       },
       {
         "slug": "motion-graphics",
@@ -882,8 +963,40 @@
         "num": "VII",
         "icon": "film",
         "href": "https://aistudiohana.ir/student-works.html?ch=series",
-        "count": 1,
+        "count": 5,
         "items": [
+          {
+            "kind": "video",
+            "title": "حتی در مرگ، مال تو هستم",
+            "student": "",
+            "file": "assets/media/students/series/02-dark-knight-and-angel.mp4",
+            "poster": "assets/media/students/series/02-dark-knight-and-angel.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "سفر یک پسر تا لحظه‌ی انفجار",
+            "student": "",
+            "file": "assets/media/students/series/03-boys-journey-explosion.mp4",
+            "poster": "assets/media/students/series/03-boys-journey-explosion.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "سریال تاج‌های نفرین‌شده",
+            "student": "",
+            "file": "assets/media/students/series/04-cursed-crowns.mp4",
+            "poster": "assets/media/students/series/04-cursed-crowns.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "قرار دو نفره در کافه‌ی پاییزی",
+            "student": "",
+            "file": "assets/media/students/series/05-autumn-cafe-date.mp4",
+            "poster": "assets/media/students/series/05-autumn-cafe-date.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "لبخند در کت‌وشلوار مشکی",
@@ -901,8 +1014,48 @@
         "num": "VIII",
         "icon": "bag",
         "href": "https://aistudiohana.ir/student-works.html?ch=product-ads",
-        "count": 6,
+        "count": 11,
         "items": [
+          {
+            "kind": "video",
+            "title": "ظرف غذای هوشمند حیوانات خانگی",
+            "student": "",
+            "file": "assets/media/students/product-ads/07-smart-pet-feeder.mp4",
+            "poster": "assets/media/students/product-ads/07-smart-pet-feeder.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "از طراحی تا ساخت صندلی چرمی دست‌دوز",
+            "student": "",
+            "file": "assets/media/students/product-ads/08-handmade-leather-chair.mp4",
+            "poster": "assets/media/students/product-ads/08-handmade-leather-chair.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "سه راه خرید از آنلاین‌شاپ",
+            "student": "",
+            "file": "assets/media/students/product-ads/09-three-ways-to-buy.mp4",
+            "poster": "assets/media/students/product-ads/09-three-ways-to-buy.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "محصولت رو اینطوری معرفی نکن",
+            "student": "",
+            "file": "assets/media/students/product-ads/10-right-way-to-show-product.mp4",
+            "poster": "assets/media/students/product-ads/10-right-way-to-show-product.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "محصولت رو فقط با یک عکس معرفی نکن",
+            "student": "",
+            "file": "assets/media/students/product-ads/11-show-product-differently.mp4",
+            "poster": "assets/media/students/product-ads/11-show-product-differently.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "معرفی تجهیزات وارداتی بازرگانی",
@@ -1043,8 +1196,56 @@
         "num": "X",
         "icon": "music",
         "href": "https://aistudiohana.ir/student-works.html?ch=music-video",
-        "count": 3,
+        "count": 9,
         "items": [
+          {
+            "kind": "video",
+            "title": "اجرای خواننده روی صحنه با گروه",
+            "student": "",
+            "file": "assets/media/students/music-video/04-singer-on-stage.mp4",
+            "poster": "assets/media/students/music-video/04-singer-on-stage.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "رانندگی شبانه در شهر نئونی رترو",
+            "student": "",
+            "file": "assets/media/students/music-video/05-retro-neon-drive.mp4",
+            "poster": "assets/media/students/music-video/05-retro-neon-drive.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "دلم یه فرمالیته‌ی پاییزی می‌خواست",
+            "student": "",
+            "file": "assets/media/students/music-video/06-autumn-formal-photoshoot.mp4",
+            "poster": "assets/media/students/music-video/06-autumn-formal-photoshoot.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "اجرا روی صحنه با نور و دود",
+            "student": "",
+            "file": "assets/media/students/music-video/07-runway-performance.mp4",
+            "poster": "assets/media/students/music-video/07-runway-performance.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "رقص و اجرا زیر نور آبی",
+            "student": "",
+            "file": "assets/media/students/music-video/08-blue-light-dance.mp4",
+            "poster": "assets/media/students/music-video/08-blue-light-dance.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "پرفورمنس مد با لنز چشم‌ماهی",
+            "student": "",
+            "file": "assets/media/students/music-video/09-fisheye-fashion-performance.mp4",
+            "poster": "assets/media/students/music-video/09-fisheye-fashion-performance.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "اجرای زنده‌ی گروه ربات‌ها",
