@@ -64,7 +64,7 @@ def build():
  </div>
 </div></section>
 </main>'''
-    html += footer() + scripts('', '<script src="assets/js/media.js"></script>\n<script src="assets/js/works.js"></script>')
+    html += footer() + scripts('', '<script src="assets/js/media.js?v=984e616"></script>\n<script src="assets/js/works.js"></script>')
     return html
 
 def home_box():
