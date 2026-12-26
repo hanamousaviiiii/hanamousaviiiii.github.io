@@ -1195,3 +1195,23 @@ button.m-tile:hover .m-play{transform:scale(1.08)}
 @media (max-width:640px){
   .ch-nav{grid-template-columns:1fr}
 }
+
+/* lightbox video: spinner, center play button, error banner (so a loading video never looks like a frozen photo) */
+.lb-vwrap{position:relative;display:grid;place-items:center;max-width:100%;border-radius:20px;background:#000;overflow:hidden}
+.lb-vwrap video{max-width:100%}
+.lb-vwrap.is-loading video{filter:brightness(.72)}
+.lb-spin{position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;border:3px solid rgba(255,255,255,.18);border-top-color:var(--crimson-2);border-right-color:var(--blue);animation:lb-rot .8s linear infinite;pointer-events:none;z-index:2}
+.lb-spin[hidden],.lb-play[hidden],.lb-err[hidden]{display:none}
+@keyframes lb-rot{to{transform:rotate(360deg)}}
+.lb-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;border:1px solid rgba(255,255,255,.22);display:grid;place-items:center;color:#fff;cursor:pointer;background:linear-gradient(145deg,rgba(215,38,61,.85),rgba(47,107,255,.55));box-shadow:0 12px 36px -10px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.25);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:transform .2s,box-shadow .2s;z-index:3}
+.lb-play svg{width:30px;height:30px;margin-left:3px}
+@media (hover:hover) and (pointer:fine){.lb-play:hover{transform:translate(-50%,-50%) scale(1.06);box-shadow:0 16px 40px -10px rgba(215,38,61,.55),inset 0 1px 0 rgba(255,255,255,.3)}}
+.lb-play:focus-visible{outline:2px solid var(--blue-2);outline-offset:3px}
+.lb-vwrap.has-error{min-width:min(320px,86vw);min-height:min(240px,50vh)}
+.lb-err{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(320px,88%);padding:20px 18px;border-radius:18px;text-align:center;color:var(--ink);background:rgba(8,9,16,.88);z-index:4}
+.lb-err p{margin:0 0 14px;font-size:16px;font-weight:600}
+.lb-err-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.lb-retry,.lb-direct{font:inherit;font-size:14px;padding:9px 16px;border-radius:999px;cursor:pointer;text-decoration:none;color:#fff;border:1px solid rgba(255,255,255,.18)}
+.lb-retry{background:linear-gradient(135deg,var(--crimson-2),var(--crimson))}
+.lb-direct{background:rgba(47,107,255,.22)}
+@media (prefers-reduced-motion:reduce){.lb-spin{animation-duration:1.6s}}

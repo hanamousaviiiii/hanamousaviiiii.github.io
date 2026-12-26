@@ -100,7 +100,28 @@ jobs:
           if [ ! -f _site/error.html ] && [ -f _site/404.html ]; then cp _site/404.html _site/error.html; fi
           aws configure set default.s3.addressing_style path
           # No --delete on purpose: existing objects in the bucket are never removed.
+          EP="https://s3.ir-central1.arvanstorage.ir"
+          # 1) HTML and all other root files: short cache so new publishes show up within minutes.
           aws s3 sync _site "s3://${ARVAN_BUCKET}" \
-            --endpoint-url https://s3.ir-central1.arvanstorage.ir \
+            --endpoint-url "$EP" \
             --acl public-read \
+            --cache-control "public, max-age=300" \
+            --exclude "assets/media/*" --exclude "assets/fonts/*" \
+            --exclude "assets/css/*" --exclude "assets/js/*" \
+            --no-progress
+          # 2) CSS and JS: one day in the CDN/browser cache.
+          #    "aws s3 cp --recursive" (upload) rewrites every file, so objects already in the
+          #    bucket also get the new Cache-Control header (sync alone would skip unchanged files).
+          aws s3 cp _site "s3://${ARVAN_BUCKET}" --recursive \
+            --endpoint-url "$EP" \
+            --acl public-read \
+            --cache-control "public, max-age=86400" \
+            --exclude "*" --include "assets/css/*" --include "assets/js/*" \
+            --no-progress
+          # 3) Videos, images, covers and fonts: one year in the CDN/browser cache.
+          aws s3 cp _site "s3://${ARVAN_BUCKET}" --recursive \
+            --endpoint-url "$EP" \
+            --acl public-read \
+            --cache-control "public, max-age=31536000" \
+            --exclude "*" --include "assets/media/*" --include "assets/fonts/*" \
             --no-progress

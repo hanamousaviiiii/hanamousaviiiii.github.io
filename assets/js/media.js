@@ -36,15 +36,46 @@
     if (!lb) build(); lastFocus = btn; stage.innerHTML = ''; stage.classList.remove('zoom');
     const src = btn.dataset.src;
     if (btn.dataset.lb === 'video') {
-      const v = d.createElement('video'); v.controls = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.preload = 'metadata';
-      if (btn.dataset.poster) v.poster = btn.dataset.poster; v.src = src; stage.appendChild(v);
-      const p = v.play(); if (p && p.catch) p.catch(() => {});
+      // video inside a relative wrapper: loading spinner, center play button (when autoplay is blocked), error banner
+      const wrap = d.createElement('div'); wrap.className = 'lb-vwrap is-loading';
+      const v = d.createElement('video'); v.controls = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.setAttribute('webkit-playsinline', ''); v.preload = 'auto';
+      if (btn.dataset.poster) v.poster = btn.dataset.poster; v.src = src;
+      const spin = d.createElement('div'); spin.className = 'lb-spin'; spin.setAttribute('aria-hidden', 'true');
+      const play = d.createElement('button'); play.type = 'button'; play.className = 'lb-play'; play.setAttribute('aria-label', 'پخش ویدیو'); play.hidden = true;
+      play.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" fill="currentColor"/></svg>';
+      const err = d.createElement('div'); err.className = 'lb-err glass'; err.hidden = true; err.setAttribute('role', 'alert');
+      err.innerHTML = '<p>ویدیو بارگذاری نشد</p><div class="lb-err-btns"><button type="button" class="lb-retry">تلاش دوباره</button><a class="lb-direct" target="_blank" rel="noopener">باز کردن ویدیو</a></div>';
+      err.querySelector('.lb-direct').href = src;
+      wrap.append(v, spin, play, err); stage.appendChild(wrap);
+
+      let started = false, failed = false;
+      const showSpin = () => { if (!failed) { spin.hidden = false; wrap.classList.add('is-loading'); } };
+      const hideSpin = () => { spin.hidden = true; wrap.classList.remove('is-loading'); };
+      const showPlay = () => { if (!failed && v.paused) play.hidden = false; };
+      const hidePlay = () => { play.hidden = true; };
+      const tryPlay = () => { const p = v.play(); if (p && p.catch) p.catch(() => { if (!failed && v.paused) { hideSpin(); showPlay(); } }); };
+
+      v.addEventListener('loadstart', showSpin);
+      v.addEventListener('waiting', showSpin);
+      v.addEventListener('loadeddata', hideSpin);
+      v.addEventListener('canplay', () => { hideSpin(); if (!started && v.paused) showPlay(); });
+      v.addEventListener('playing', () => { started = true; hideSpin(); hidePlay(); });
+      v.addEventListener('pause', () => { if (!started) showPlay(); });
+      v.addEventListener('ended', hideSpin);
+      v.addEventListener('error', () => { if (v.dataset.closed || !v.getAttribute('src')) return; failed = true; hideSpin(); hidePlay(); err.hidden = false; wrap.classList.add('has-error'); });
+      play.addEventListener('click', () => { hidePlay(); tryPlay(); });
+      err.querySelector('.lb-retry').addEventListener('click', () => {
+        failed = false; started = false; err.hidden = true; wrap.classList.remove('has-error'); showSpin();
+        v.load(); tryPlay();
+      });
+      tryPlay();
     } else { const im = d.createElement('img'); im.src = src; im.alt = btn.getAttribute('aria-label') || ''; im.title = 'برای دیدن در اندازه‌ی کامل بزنید'; im.addEventListener('click', () => { stage.classList.toggle('zoom'); stage.scrollTop = 0; }); stage.appendChild(im); }
     lb.hidden = false; d.documentElement.classList.add('lb-open');
     requestAnimationFrame(() => lb.classList.add('on')); lb.querySelector('.lb-x').focus();
   }
   function close() {
-    const v = stage.querySelector('video'); if (v) { v.pause(); v.removeAttribute('src'); v.load(); }
+    const v = stage.querySelector('video'); if (v) { v.dataset.closed = '1'; v.pause(); v.removeAttribute('src'); v.querySelectorAll('source').forEach(x => x.remove()); v.load(); }
+    stage.querySelectorAll('video').forEach(x => { x.onerror = null; });
     lb.classList.remove('on'); d.documentElement.classList.remove('lb-open');
     setTimeout(() => { lb.hidden = true; stage.innerHTML = ''; }, 250); lastFocus && lastFocus.focus();
   }
