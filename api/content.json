@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T08:23:15+00:00",
+  "generated": "2026-12-26T07:05:58+00:00",
   "site": {
     "name": "hana.aistudio",
     "url": "https://aistudiohana.ir",
@@ -950,8 +950,24 @@
         "num": "VI",
         "icon": "phone",
         "href": "https://aistudiohana.ir/student-works.html?ch=story-motion",
-        "count": 2,
+        "count": 4,
         "items": [
+          {
+            "kind": "video",
+            "title": "جشنواره یلدا؛ آموزش جامع هوش مصنوعی",
+            "student": "",
+            "file": "assets/media/students/story-motion/03-yalda-festival-ai-course.mp4",
+            "poster": "assets/media/students/story-motion/03-yalda-festival-ai-course.jpg",
+            "shape": ""
+          },
+          {
+            "kind": "video",
+            "title": "جشنواره یلدا با کت گل‌دار و قیمت تخفیف",
+            "student": "",
+            "file": "assets/media/students/story-motion/04-yalda-festival-floral-outfit.mp4",
+            "poster": "assets/media/students/story-motion/04-yalda-festival-floral-outfit.jpg",
+            "shape": ""
+          },
           {
             "kind": "video",
             "title": "انیمیشن شنی برای پدر",
